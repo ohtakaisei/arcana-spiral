@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>サポート / FAQ — ARCANA SPIRAL</title>
+<meta name="description" content="アルカナスパイラル（ARCANA SPIRAL）のサポート・よくある質問。購入の復元手順、返金、セーブデータ、お問い合わせ方法。">
+<style>
+:root{
+  --bg:#f7f6f3; --panel:#ffffff; --ink:#22201d; --muted:#605c55;
+  --line:#e2ded6; --accent:#5b4a86; --accent-soft:#efecf6;
+  --radius:10px;
+  --font: -apple-system, BlinkMacSystemFont, "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Noto Sans JP", "Yu Gothic", Meiryo, system-ui, sans-serif;
+}
+@media (prefers-color-scheme: dark){
+  :root{
+    --bg:#16151a; --panel:#1e1d24; --ink:#e8e6e1; --muted:#a49f98;
+    --line:#31303a; --accent:#a695d8; --accent-soft:#26232f;
+  }
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%; scroll-behavior:smooth}
+body{margin:0; background:var(--bg); color:var(--ink); font-family:var(--font); font-size:16px; line-height:1.85; letter-spacing:.01em}
+.wrap{max-width:760px; margin:0 auto; padding:0 20px 72px}
+header.site{border-bottom:1px solid var(--line); background:var(--panel)}
+header.site .wrap{padding-top:36px; padding-bottom:28px}
+.back{font-size:13px; color:var(--muted); text-decoration:none; display:inline-block; margin-bottom:16px}
+.back:hover{color:var(--accent)}
+.eyebrow{font-size:12px; letter-spacing:.22em; text-transform:uppercase; color:var(--muted); margin:0 0 10px}
+h1{font-size:26px; line-height:1.4; margin:0 0 6px; font-weight:600}
+.subtitle{color:var(--muted); margin:0; font-size:14px}
+h2{font-size:19px; font-weight:600; margin:44px 0 12px; padding-bottom:8px; border-bottom:1px solid var(--line); scroll-margin-top:16px}
+h3{font-size:16px; font-weight:600; margin:28px 0 8px}
+h3 .q{color:var(--accent); margin-right:6px}
+p{margin:0 0 14px}
+ul,ol{margin:0 0 16px; padding-left:1.4em}
+li{margin-bottom:7px}
+ol li::marker{color:var(--accent); font-weight:600}
+a{color:var(--accent); text-decoration:underline; text-underline-offset:3px}
+a:hover{opacity:.75}
+.en{color:var(--muted); font-size:14.5px}
+.lang{display:inline-block; font-size:10.5px; letter-spacing:.16em; font-weight:600; color:var(--muted); border:1px solid var(--line); border-radius:999px; padding:1px 9px; margin:0 0 10px}
+.card{background:var(--panel); border:1px solid var(--line); border-radius:var(--radius); padding:20px 22px; margin:18px 0}
+.card p:last-child, .card ol:last-child, .card ul:last-child{margin-bottom:0}
+.notice{background:var(--accent-soft); border:1px solid var(--line); border-left:3px solid var(--accent); border-radius:var(--radius); padding:16px 18px; margin:20px 0}
+.notice p:last-child{margin-bottom:0}
+.meta{font-size:13px; color:var(--muted)}
+.toc{list-style:none; padding:0; margin:20px 0 0; display:flex; flex-wrap:wrap; gap:8px}
+.toc a{display:block; text-decoration:none; color:var(--ink); border:1px solid var(--line); border-radius:var(--radius); padding:8px 14px; background:var(--panel); font-size:14px}
+.toc a:hover{border-color:var(--accent); opacity:1}
+.divider{border:0; border-top:1px solid var(--line); margin:40px 0}
+footer.site{border-top:1px solid var(--line); margin-top:56px}
+footer.site .wrap{padding-top:24px; padding-bottom:40px}
+footer.site p{font-size:13px; color:var(--muted); margin:0 0 6px}
+@media (max-width:480px){ body{font-size:15px} h1{font-size:22px} }
+</style>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap">
+    <a class="back" href="index.html">← ARCANA SPIRAL サポート</a>
+    <p class="eyebrow">Support &amp; FAQ</p>
+    <h1>サポート / よくある質問</h1>
+    <p class="subtitle">アルカナスパイラル（ARCANA SPIRAL）／ 最終更新: 2026年8月17日</p>
+  </div>
+</header>
+
+<main class="wrap">
+
+  <ul class="toc">
+    <li><a href="#restore">購入の復元 / Restore Purchases</a></li>
+    <li><a href="#purchase">課金・返金 / Purchases &amp; Refunds</a></li>
+    <li><a href="#save">セーブデータ / Save Data</a></li>
+    <li><a href="#privacy">プライバシー / Privacy</a></li>
+    <li><a href="#trouble">不具合 / Troubleshooting</a></li>
+    <li><a href="#contact">お問い合わせ / Contact</a></li>
+  </ul>
+
+  <!-- ============ 購入の復元（審査で必ず確認される項目） ============ -->
+  <h2 id="restore">購入の復元 / Restoring Purchases</h2>
+
+  <div class="notice">
+    <p>買い切り（非消耗型）の App内課金は、購入時と同じ Apple Account でサインインしていれば、
+    <strong>追加料金なしで何度でも復元</strong>できます。機種変更、アプリの再インストール、
+    端末初期化のあとはこの手順で購入内容を戻してください。</p>
+    <p class="meta">Non-consumable in-app purchases can be restored at no additional charge,
+    as long as you are signed in with the same Apple Account used for the original purchase.</p>
+  </div>
+
+  <span class="lang">日本語</span>
+  <h3>アプリ内から復元する手順</h3>
+  <div class="card">
+    <ol>
+      <li>端末が Apple の App Store にアクセスできる状態であることを確認します
+          （購入の復元時のみ、Apple のサーバーとの通信が必要です）。</li>
+      <li>「設定」App →「（自分の名前）」から、購入時と<strong>同じ Apple Account</strong>で
+          サインインしていることを確認します。</li>
+      <li>アルカナスパイラルを起動します。</li>
+      <li>タイトル画面またはゲーム内メニューの <strong>「設定」</strong> を開きます。</li>
+      <li><strong>「ショップ」</strong>（または「ストア」）セクションを開きます。</li>
+      <li><strong>「購入を復元（Restore Purchases）」</strong> をタップします。</li>
+      <li>Apple Account の認証を求められた場合は、パスワードまたは Face ID / Touch ID で承認します。</li>
+      <li>復元が完了すると確認メッセージが表示され、購入済みコンテンツが解放されます。</li>
+    </ol>
+  </div>
+
+  <h3>復元できない場合のチェックポイント</h3>
+  <ul>
+    <li><strong>Apple Account が異なっていませんか。</strong>
+        購入は Apple Account 単位で管理されます。別のアカウントで購入したコンテンツは復元できません。</li>
+    <li><strong>ネットワークに接続されていますか。</strong>
+        ゲーム本編はオフラインで動作しますが、復元処理には一時的に通信が必要です。
+        機内モードをオフにしてお試しください。</li>
+    <li><strong>ファミリー共有の設定をご確認ください。</strong>
+        ファミリー共有の対象外の商品は、購入者本人のアカウントでのみ利用できます。</li>
+    <li><strong>消耗型アイテムは復元対象外です。</strong>
+        使い切りのアイテムは仕様上、復元できません。</li>
+    <li>App Store の障害が発生している場合があります。時間をおいて再度お試しください。</li>
+  </ul>
+  <p>
+    上記を試しても復元できない場合は、購入日時・商品名・Apple の領収書（メール）の情報を添えて
+    <a href="#contact">サポート窓口</a>までご連絡ください。
+  </p>
+
+  <span class="lang">ENGLISH</span>
+  <h3>How to restore your purchases</h3>
+  <div class="card">
+    <ol class="en">
+      <li>Make sure your device can reach the App Store. (Network access is required only for restoring.)</li>
+      <li>In the <strong>Settings</strong> app, confirm you are signed in with the
+          <strong>same Apple Account</strong> used for the original purchase.</li>
+      <li>Launch ARCANA SPIRAL.</li>
+      <li>Open <strong>Settings</strong> from the title screen or the in-game menu.</li>
+      <li>Open the <strong>Shop</strong> (Store) section.</li>
+      <li>Tap <strong>Restore Purchases</strong>.</li>
+      <li>Authenticate with your Apple Account password or Face ID / Touch ID if prompted.</li>
+      <li>A confirmation message appears and your purchased content is unlocked.</li>
+    </ol>
+  </div>
+  <p class="en">
+    If restoring fails: verify the Apple Account, turn off Airplane Mode, check Family Sharing
+    eligibility, and note that consumable items cannot be restored. If it still fails,
+    <a href="#contact">contact support</a> with your purchase date, product name, and Apple receipt.
+  </p>
+
+  <hr class="divider">
+
+  <!-- ============ 課金・返金 ============ -->
+  <h2 id="purchase">課金・返金について / Purchases &amp; Refunds</h2>
+
+  <h3><span class="q">Q.</span> どのような App内課金がありますか？</h3>
+  <p>
+    追加コンテンツやアンロック要素などの<strong>買い切り（非消耗型）</strong>を中心に提供しています。
+    サブスクリプション（定期購読）はありません。価格と内容は購入確認画面に表示されます。
+  </p>
+  <p class="en">
+    Purchases are primarily one-time, non-consumable unlocks. There is no subscription.
+  </p>
+
+  <h3><span class="q">Q.</span> 返金してもらえますか？</h3>
+  <div class="card">
+    <p>
+      <strong>App内課金の返金はすべて Apple が管轄しています。</strong>
+      開発者は返金の可否を判断することも、返金処理を行うこともできません。
+    </p>
+    <p>
+      返金をご希望の場合は、Apple の
+      <a href="https://reportaproblem.apple.com/" target="_blank" rel="noopener">reportaproblem.apple.com</a>
+      にサインインし、対象の購入を選んで「問題を報告する」からご申請ください。
+      iOS の「設定」→「（自分の名前）」→「メディアと購入」→「アカウント」→「購入履歴」からも
+      確認できます。
+    </p>
+    <p class="meta">
+      All refunds are handled solely by Apple. The developer cannot approve or issue refunds.
+      Please submit refund requests at reportaproblem.apple.com.
+    </p>
+  </div>
+
+  <h3><span class="q">Q.</span> 身に覚えのない請求があります</h3>
+  <p>
+    購入履歴は Apple の
+    <a href="https://reportaproblem.apple.com/" target="_blank" rel="noopener">reportaproblem.apple.com</a>
+    でご確認いただけます。ご家族による購入の可能性がある場合は、iOS の「スクリーンタイム」→
+    「コンテンツとプライバシーの制限」→「iTunes および App Store での購入」から
+    App内課金を「許可しない」に設定できます。
+  </p>
+
+  <hr class="divider">
+
+  <!-- ============ セーブデータ ============ -->
+  <h2 id="save">セーブデータ / Save Data</h2>
+
+  <h3><span class="q">Q.</span> セーブデータはどこに保存されますか？</h3>
+  <p>
+    お使いの端末内、本アプリ専用の保存領域にのみ保存されます。外部サーバーへの送信や
+    クラウド同期は行いません。開発者がセーブデータにアクセスすることはできません。
+  </p>
+  <p class="en">
+    Save data is stored only in the App’s private storage on your device. There is no cloud
+    sync and the developer cannot access it.
+  </p>
+
+  <h3><span class="q">Q.</span> 機種変更でデータを引き継げますか？</h3>
+  <p>
+    クラウドセーブを提供していないため、<strong>ゲームの進行データは引き継げません</strong>。
+    ただし、買い切りの App内課金は同じ Apple Account であれば
+    <a href="#restore">購入の復元</a>で新しい端末でも利用できます。
+    暗号化された端末バックアップからの復元により、進行データが引き継がれる場合もあります。
+  </p>
+
+  <h3><span class="q">Q.</span> データを消してやり直したい</h3>
+  <p>
+    ゲーム内の「設定」→「データ」→「セーブデータを初期化」から消去できます。
+    この操作は取り消せません。なお、本アプリを削除すると端末内のセーブデータも削除されます
+    （購入内容は Apple Account に残るため、再インストール後に復元できます）。
+  </p>
+
+  <hr class="divider">
+
+  <!-- ============ プライバシー ============ -->
+  <h2 id="privacy">プライバシー / Privacy</h2>
+
+  <h3><span class="q">Q.</span> 個人情報は収集されますか？</h3>
+  <div class="notice">
+    <p>
+      <strong>いいえ。本アプリは一切のユーザーデータを収集・送信しません。</strong>
+      アナリティクス、広告、トラッキング、クラッシュレポート送信、外部サーバーとの通信は
+      一切ありません。アカウント登録も不要です。
+    </p>
+    <p class="meta">
+      No. The App collects and transmits no user data of any kind — no analytics, ads,
+      tracking, crash reporting, or external servers. No account is required.
+    </p>
+  </div>
+  <p>詳細は<a href="privacy.html">プライバシーポリシー</a>をご覧ください。</p>
+
+  <h3><span class="q">Q.</span> オフラインで遊べますか？</h3>
+  <p>
+    はい。本アプリは完全オフラインで動作します。機内モードのままでも最初から最後まで
+    プレイできます。通信が必要なのは、App内課金の購入時と
+    <a href="#restore">購入の復元</a>時のみで、これらは Apple の StoreKit が処理します。
+  </p>
+
+  <hr class="divider">
+
+  <!-- ============ トラブルシューティング ============ -->
+  <h2 id="trouble">不具合・動作について / Troubleshooting</h2>
+
+  <h3><span class="q">Q.</span> アプリが起動しない／途中で落ちる</h3>
+  <ol>
+    <li>アプリを完全に終了し、再起動します（App スイッチャーから上にスワイプ）。</li>
+    <li>端末を再起動します。</li>
+    <li>App Store で本アプリが最新版に更新されているか確認します。</li>
+    <li>iOS を最新版に更新します。</li>
+    <li>端末のストレージ空き容量を確認します（空きが少ないと保存に失敗することがあります）。</li>
+  </ol>
+  <p>
+    改善しない場合は、端末機種・iOS バージョン・アプリバージョン・発生手順を添えて
+    <a href="#contact">サポート窓口</a>までご連絡ください。
+    <span class="meta">本アプリはクラッシュログを自動送信しないため、状況を文章でお知らせいただけると助かります。</span>
+  </p>
+
+  <h3><span class="q">Q.</span> 音が出ない／動作が重い</h3>
+  <ul>
+    <li>本体のサイレントスイッチと音量、ゲーム内「設定」の音量をご確認ください。</li>
+    <li>低電力モードが有効だと描画が制限される場合があります。</li>
+    <li>他のアプリを終了してメモリを解放してからお試しください。</li>
+  </ul>
+
+  <h3><span class="q">Q.</span> 対応環境を教えてください</h3>
+  <p>
+    iPhone / iPad（対応 iOS バージョンは App Store の製品ページをご確認ください）。
+    対象年齢は 12+ です。
+    <!-- ※差し替えてください: 実際の最低対応 iOS バージョンを記載してください（例: iOS 16.0 以降）。 -->
+  </p>
+
+  <hr class="divider">
+
+  <!-- ============ 連絡先 ============ -->
+  <h2 id="contact">お問い合わせ / Contact</h2>
+  <p>
+    上記で解決しない場合は、下記までメールでご連絡ください。日本語・英語に対応しています。
+    通常 3〜5 営業日以内に返信いたします。
+  </p>
+  <!-- ※差し替えてください: 下記のメールアドレスは仮のプレースホルダです。実際のサポート用アドレスに置き換えてください。 -->
+  <!-- 連絡先を変えるときは、この4ファイルすべての同じ箇所を差し替える。 -->
+  <div class="card">
+    <p><strong>kaiseiota0620@gmail.com</strong></p>
+    <p>ご連絡の際は、以下をお知らせください：</p>
+    <ul style="margin-bottom:0">
+      <li>端末機種（例: iPhone 15 Pro）</li>
+      <li>iOS バージョン</li>
+      <li>アプリのバージョン（設定画面の下部に表示されます）</li>
+      <li>発生している症状と再現手順</li>
+      <li>課金に関するお問い合わせの場合は、購入日と商品名</li>
+    </ul>
+  </div>
+  <p class="en">
+    Please include your device model, iOS version, app version, a description of the issue with
+    steps to reproduce, and — for purchase issues — the purchase date and product name.
+    We reply in Japanese or English, usually within 3–5 business days.
+  </p>
+
+  <div class="notice">
+    <p><strong>返金のご依頼は Apple へ。</strong> 開発者は返金処理を行えません。
+    <a href="https://reportaproblem.apple.com/" target="_blank" rel="noopener">reportaproblem.apple.com</a>
+    をご利用ください。</p>
+    <p class="meta"><strong>For refunds, contact Apple.</strong> The developer cannot process refunds.</p>
+  </div>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <p>ARCANA SPIRAL — アルカナスパイラル</p>
+    <p>
+      <a href="index.html">Home</a> ・
+      <a href="privacy.html">Privacy</a> ・
+      <a href="terms.html">Terms</a>
+    </p>
+    <p>最終更新 / Last updated: 2026-08-17</p>
+  </div>
+</footer>
+
+</body>
+</html>
